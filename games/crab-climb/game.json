@@ -1,0 +1,24 @@
+{
+  "slug": "crab-climb",
+  "title": "Crab Climb",
+  "by": "the kit (exemplar)",
+  "icon": "🦀",
+  "check": {
+    "ok": true,
+    "at": "2026-09-23T11:14:38",
+    "frames": 66,
+    "errors": []
+  },
+  "status": "playable",
+  "engine": "gk",
+  "players": 1,
+  "date": "2026-09-22",
+  "version": 1,
+  "orient": "landscape",
+  "controls": "lr+a",
+  "prompt": "EXEMPLAR — platformer: run, jump, collect shells, stomp seagulls, dodge spikes, reach the flag before time runs out.",
+  "tags": [
+    "platformer",
+    "exemplar"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "shark-dodge",
+  "title": "Shark Dodge",
+  "by": "the kit (exemplar)",
+  "icon": "🦈",
+  "check": {
+    "ok": true,
+    "at": "2026-09-23T11:21:39",
+    "frames": 69,
+    "errors": []
+  },
+  "status": "playable",
+  "engine": "gk",
+  "players": 1,
+  "date": "2026-09-22",
+  "version": 1,
+  "orient": "landscape",
+  "controls": "dpad+ab",
+  "prompt": "EXEMPLAR — dodge/survival: swim around, sharks come faster and faster, grab shells, dash with B.",
+  "tags": [
+    "dodge",
+    "survival",
+    "exemplar"
+  ]
+}

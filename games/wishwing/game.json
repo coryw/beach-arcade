@@ -1,0 +1,286 @@
+{
+  "slug": "wishwing",
+  "title": "Wishwing",
+  "by": "Cory",
+  "icon": "🐥",
+  "date": "2026-12-18",
+  "prompt": "The idea of being able to type something, have it built, and then play with it was awesome.",
+  "engine": "gk",
+  "lane": "2d",
+  "genre": "tap-2d",
+  "orient": "portrait",
+  "players": 1,
+  "controls": "tap",
+  "controls_label": "Type a ride · tap to steer",
+  "look": {
+    "name": "Lagoon Letterpress",
+    "lane": "papercraft",
+    "palette": [
+      "#90dded",
+      "#1999a6",
+      "#ffce5b",
+      "#ff635b",
+      "#fff5d9"
+    ],
+    "font": "lilita-one",
+    "tone": "none",
+    "camera": "static",
+    "hero": "Drawn duck sprite with an orange bill, streaming red scarf and modular paper mount"
+  },
+  "climax": "frenzy",
+  "probes": [
+    {
+      "name": "tap-moves-cursor",
+      "phone": false,
+      "steps": [
+        [
+          "adv",
+          800
+        ],
+        [
+          "press",
+          "Enter"
+        ],
+        [
+          "adv",
+          800
+        ],
+        [
+          "tap",
+          "640,360"
+        ],
+        [
+          "adv",
+          200
+        ]
+      ],
+      "expect": {
+        "focus.cursor": "changed"
+      }
+    },
+    {
+      "name": "type-and-fly",
+      "phone": true,
+      "steps": [
+        [
+          "adv",
+          700
+        ],
+        [
+          "tap",
+          "#wish"
+        ],
+        [
+          "press",
+          "i"
+        ],
+        [
+          "press",
+          "c"
+        ],
+        [
+          "press",
+          "y"
+        ],
+        [
+          "press",
+          "Space"
+        ],
+        [
+          "press",
+          "c"
+        ],
+        [
+          "press",
+          "a"
+        ],
+        [
+          "press",
+          "t"
+        ],
+        [
+          "press",
+          "Enter"
+        ],
+        [
+          "adv",
+          500
+        ],
+        [
+          "tap",
+          "310,300"
+        ],
+        [
+          "adv",
+          750
+        ]
+      ],
+      "expect": {
+        "ride": "==icy cat",
+        "power": "==Freezes",
+        "count": ">=1"
+      }
+    },
+    {
+      "name": "shared-ride",
+      "query": "#ride=pirate+rocket+cat&beat=888",
+      "steps": [
+        [
+          "adv",
+          700
+        ],
+        [
+          "press",
+          "Enter"
+        ],
+        [
+          "adv",
+          500
+        ]
+      ],
+      "expect": {
+        "ride": "==pirate rocket cat",
+        "power": "==Turbo",
+        "rival": 888
+      }
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "launch",
+      "query": "god=1",
+      "steps": [
+        [
+          "adv",
+          650
+        ],
+        [
+          "press",
+          "Enter"
+        ],
+        [
+          "adv",
+          500
+        ],
+        [
+          "press",
+          "Space"
+        ],
+        [
+          "adv",
+          700
+        ]
+      ],
+      "expect": {
+        "screen": "play",
+        "stage": "Lagoon",
+        "count": ">=1"
+      },
+      "then": [
+        [
+          "adv",
+          2000
+        ]
+      ],
+      "expect_then": {
+        "error": null
+      }
+    },
+    {
+      "name": "late",
+      "query": "god=1&at=Peach",
+      "steps": [
+        [
+          "adv",
+          800
+        ],
+        [
+          "press",
+          "Enter"
+        ],
+        [
+          "adv",
+          3000
+        ]
+      ],
+      "expect": {
+        "screen": "play",
+        "stage": "==Peach"
+      },
+      "then": [
+        [
+          "adv",
+          8000
+        ]
+      ],
+      "expect_then": {
+        "error": null
+      }
+    },
+    {
+      "name": "golden",
+      "query": "god=1&at=Frenzy",
+      "steps": [
+        [
+          "adv",
+          600
+        ],
+        [
+          "press",
+          "Enter"
+        ],
+        [
+          "adv",
+          350
+        ],
+        [
+          "press",
+          "Space"
+        ],
+        [
+          "adv",
+          950
+        ]
+      ],
+      "expect": {
+        "screen": "play",
+        "stage": "Frenzy",
+        "count": ">=11",
+        "score": ">=30"
+      },
+      "then": [
+        [
+          "adv",
+          8000
+        ]
+      ],
+      "expect_then": {
+        "stage": "Peach",
+        "error": null
+      }
+    }
+  ],
+  "exemplar": false,
+  "status": "playable",
+  "version": 2,
+  "check": {
+    "ok": true,
+    "gate": 2,
+    "hash": "97afa5db46e81459ed4e442f3f6f7dd7d7967dcd"
+  },
+  "review": {
+    "at": "2026-12-18T13:06:54",
+    "hash": "97afa5db46e81459ed4e442f3f6f7dd7d7967dcd",
+    "sheet_sha1": "d2f3cec1bcd326f7e99f4ff47b0d7adeeebc711a",
+    "warnings": 0,
+    "tests": 6,
+    "judge": {
+      "model": "sonnet",
+      "verdict": "distinct",
+      "pair": null,
+      "reason": "The candidate (3) is a flat 2D cartoon game. It has a portrait-column play area, a cream HUD pill, a flying shark with duck bubbles, spiky red enemies, and a bright teal wave background. Image 1 is a 3D voxel desert game with a robot character. Image 2 is a dark, glowing 3D night scene with a hoverboard rider. Image 4 is a top-down beach and kayak scene. Image 4 also has a centered portrait column",
+      "cost_usd": 0.0354232
+    },
+    "notes": "Phone pond, pirate rocket cat challenge, steering, rescue and score HUD checked. All four dock buttons clear the bottom safe area."
+  }
+}

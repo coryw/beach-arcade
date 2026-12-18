@@ -1,0 +1,20 @@
+{
+  "slug": "puppy-adventures",
+  "title": "Puppy Adventures",
+  "by": "the Beach Crew",
+  "icon": "🐶",
+  "date": "2026-09-24",
+  "engine": "gk",
+  "orient": "landscape",
+  "controls": "dpad+ab",
+  "players": 1,
+  "prompt": "A puppy game that has adventures. A puppy adventure game. And weapons and rivalry. Climbing up cliffs and sharks. Puppy love. And boss battles, like major boss battles. No blood. No bad words. So let's take you away when you die. Birds. It's three dimensional. The puppies eat ice cream cones for health. Pizza for lunch.",
+  "status": "playable",
+  "version": 1,
+  "check": {
+    "ok": true,
+    "at": "2026-09-24T10:58:23",
+    "frames": 206,
+    "errors": []
+  }
+}
